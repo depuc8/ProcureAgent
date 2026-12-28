@@ -28,9 +28,14 @@ To demonstrate the skill, use `assets/sample/vendors.csv` (fictional vendors) an
 
 The scripts need Python 3.9 or later and nothing else. They make no network calls and write only the state file you name.
 
-Below, `procure` stands for `python3 <this skill's folder>/scripts/procure.py`, and `run.json` is a state file in the user's working folder. Every command prints JSON. On `"status": "error"`, fix the cause named in the message.
+`procure.py` imports the other five scripts, so all six must sit in one folder:
 
-**If the scripts cannot be run here** (no Python, or only the text of this skill is available), do the same steps by hand using the exact rules in `references/ranking-and-policy.md` and `references/contract-rubric.md`. Show the arithmetic, and state in the recommendation that the figures were worked out by hand and not by the scripts.
+- **If this skill is a folder on disk**, use its `scripts/` folder.
+- **If its files are loaded one at a time** (for example through a marketplace connection), load `scripts/procure.py`, `money.py`, `vendors.py`, `contracts.py`, `policy.py` and `drafts.py`. Save them unchanged, under those names, in one new temporary folder. Do the same for the policy or sample files you use. Delete the folder when the purchase is finished, including any follow-ups.
+
+Below, `procure` stands for `python3 <scripts folder>/procure.py`, and `run.json` is a state file in the user's working folder. Every command prints JSON. On `"status": "error"`, fix the cause named in the message.
+
+**If the scripts cannot be run here** (no Python, or no way to save and run files), do the same steps by hand using the exact rules in `references/ranking-and-policy.md` and `references/contract-rubric.md`. Show the arithmetic, and state in the recommendation that the figures were worked out by hand and not by the scripts.
 
 ## Workflow
 
