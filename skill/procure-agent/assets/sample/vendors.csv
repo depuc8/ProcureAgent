@@ -1,0 +1,5 @@
+vendor_id,name,category,unit_price,rating,delivery_days,certifications,min_order_qty,is_preferred,contract_file
+V0002,Bluepeak Systems India Pvt Ltd,Laptops,68900,4.4,18,ISO 9001;BIS,10,true,contracts/V0002.txt
+V0003,Nimbus Devices Ltd,Laptops,59900,4.1,12,ISO 9001;BIS,1,false,contracts/V0003.txt
+V0005,Orion Digital Supply LLP,Laptops,63500,4.0,10,BIS,1,false,contracts/V0005.txt
+V0075,Kaveri Devices,Laptops,49400,3.6,20,BIS,1,false,

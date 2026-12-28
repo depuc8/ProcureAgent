@@ -4,6 +4,7 @@ tests
 dashboard
 deploy
 scripts
+skill
 logs
 __pycache__
 *.pyc
